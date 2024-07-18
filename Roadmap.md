@@ -1,20 +1,16 @@
-## Roadmap (Last Updated: Sunday, July 14, 9:22 PM)
+## Roadmap (Last Updated: Sunday, July 18, 2:43 PM)
 ### 1.3 - Trickier Trials
 - More biomes for each trial
-- Unique trees, crops, mobs (survivable)
 - Branching trials
 - Upgraded biomes
 - More structures
 - More equipment
 - More enemies
 - More difficulty
-- More interesting boss moves
-- Make lore easier to understand
+- More interesting bosses
 - Trial Coins
-### 1.4 - Graphical Gag
-- Huge texture revamps
-- 3D modeled gear (sometimes)
-### 1.5 - Cool Stuff To Mess With
+### 1.4 - Cool Stuff To Mess With
+- Lore drops
 - Triangle gear
 - Crashed ships
 - Future tech
@@ -34,7 +30,7 @@
 - Some mods can be crafted, others looted from dimensions like trials, or dropped from bosses
 - Higher level trials should give jewels to buff tools up to that level
 - The only modifiable gear, allowing for continuous upgrading without making new gear, easy to repair
-### 1.6 - Magical Magicness
+### 1.5 - Magical Magicness
 - More wands, totems
 - More magical foods
 - Mounts
@@ -53,9 +49,9 @@
 - Wizard trading currency and quests
 #### Magic Consumables 
 - Able to give super op temporary buffs by eating
-### 1.7 - Storage Front
+### 1.6 - Storage Front
 - Add more storage options like cubbycube, probably replace cubbycubes with different system though
-### 1.8 - Infinity and Beyond
+### 1.7 - Infinity and Beyond
 - Add a way to obtain infinitite (in progress)
 - Infinitite Gear (most powerful endgame gear, literally all powerful)
 ### 2.0 - The Rewrite
