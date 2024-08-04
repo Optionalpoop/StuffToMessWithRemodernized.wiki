@@ -1,15 +1,5 @@
-## Roadmap (Last Updated: Sunday, July 18, 2:43 PM)
-### 1.3 - Trickier Trials
-- More biomes for each trial
-- Branching trials
-- Upgraded biomes
-- More structures
-- More equipment
-- More enemies
-- More difficulty
-- More interesting bosses
-- Trial Coins
-### 1.4 - Cool Stuff To Mess With
+## Roadmap (Last Updated: Sunday, August 4, 7:44 PM)
+### 1.5 - Cool Stuff To Mess With
 - Lore drops
 - Triangle gear
 - Crashed ships
@@ -30,14 +20,9 @@
 - Some mods can be crafted, others looted from dimensions like trials, or dropped from bosses
 - Higher level trials should give jewels to buff tools up to that level
 - The only modifiable gear, allowing for continuous upgrading without making new gear, easy to repair
-### 1.5 - Magical Magicness
-- More wands, totems
-- More magical foods
-- Mounts
-- Wizard battle bosses
-- Magic towers to find wizards
+### 1.6 - Magical Magicness
+- More wands
 - Trading for new magic exclusive to trade
-- Ways to farm stuff like magicite
 #### Wands
 - Wands can be modified using spell books
 - Different tiers of wands for different levels of power, you need higher spell books to use higher wands
@@ -49,10 +34,5 @@
 - Wizard trading currency and quests
 #### Magic Consumables 
 - Able to give super op temporary buffs by eating
-### 1.6 - Storage Front
-- Add more storage options like cubbycube, probably replace cubbycubes with different system though
-### 1.7 - Infinity and Beyond
-- Add a way to obtain infinitite (in progress)
-- Infinitite Gear (most powerful endgame gear, literally all powerful)
 ### 2.0 - The Rewrite
 - Rewrite to Fabric and abandon MCreator (sorry MCreator, you're great for adding content but having a properly coded mod and in Fabric would be so nice)
