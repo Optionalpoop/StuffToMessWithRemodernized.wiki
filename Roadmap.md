@@ -1,5 +1,5 @@
-## Roadmap (Last Updated: Sunday, August 4, 7:44 PM)
-### 1.5 - Cool Stuff To Mess With
+## Roadmap (Last Updated: Sunday, September 1, 10:27 PM)
+### 1.6 - Cool Stuff To Mess With
 - Lore drops
 - Triangle gear
 - Crashed ships
@@ -20,19 +20,5 @@
 - Some mods can be crafted, others looted from dimensions like trials, or dropped from bosses
 - Higher level trials should give jewels to buff tools up to that level
 - The only modifiable gear, allowing for continuous upgrading without making new gear, easy to repair
-### 1.6 - Magical Magicness
-- More wands
-- Trading for new magic exclusive to trade
-#### Wands
-- Wands can be modified using spell books
-- Different tiers of wands for different levels of power, you need higher spell books to use higher wands
-- Spell books are broken OP but hard to find
-- Traded from wizards, boss drops, trials
-- Spells include fire blasts, healing, summoning mobs
-- Wands eventually break
-- Most powerful ranged weapons
-- Wizard trading currency and quests
-#### Magic Consumables 
-- Able to give super op temporary buffs by eating
 ### 2.0 - The Rewrite
 - Rewrite to Fabric and abandon MCreator (sorry MCreator, you're great for adding content but having a properly coded mod and in Fabric would be so nice)
